@@ -1,0 +1,20 @@
+# Ignore environment variable files
+.env
+
+# Node modules folder (very important)
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional: VS Code settings
+.vscode/
+
+# Optional: coverage reports, temp files
+coverage/
+*.tmp
